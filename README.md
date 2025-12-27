@@ -72,7 +72,7 @@ npm run dev
 
 ## 🌐 Live
 
-visit streak-x here: [Streak X](https://streak-x.iamvkr.in)
+visit streak-x here: [Streak X](https://streak-x.vercel.app/)
 
 ---
 
